@@ -11,6 +11,13 @@ How each version's entry is written:
 - One short line per change, saying what the commentator will notice, not
   how it was done. Details belong in the README.
 
+## v1.3.1
+
+### Improvements
+
+- Updates and downloads now come from the Apex Commentator releases page (github.com/ShamzOut2/Commentator_Releases).
+- Apex Commentator now has a licence: free to use, but not to sell, share elsewhere, modify or reuse. The installer shows it.
+
 ## v1.3.0
 
 ### New features
