@@ -11,6 +11,13 @@ How each version's entry is written:
 - One short line per change, saying what the commentator will notice, not
   how it was done. Details belong in the README.
 
+## v1.3.2
+
+### Fixes
+
+- Replay transition: plays before the cut into a replay and back to live (it was a second late), from the app's replay buttons, hotkeys and auto return. The 1 s data delay still holds for everything else.
+- Replay transition: "Show all on my screen" in the Widgets tab now puts it up too.
+
 ## v1.3.1
 
 ### Improvements
