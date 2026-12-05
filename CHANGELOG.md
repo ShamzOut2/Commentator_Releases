@@ -11,6 +11,22 @@ How each version's entry is written:
 - One short line per change, saying what the commentator will notice, not
   how it was done. Details belong in the README.
 
+## v1.4.0
+
+### New features
+
+- Track map: a pointer can follow the overall leader or each class leader, sitting on the inside of the track and pointing at the car.
+
+### Improvements
+
+- Track facts: at least 10 for every known track, with more stories, driver anecdotes and how corners got their names.
+- Modern design: widgets wipe out again when they leave, instead of just shrinking away.
+
+### Fixes
+
+- The popped-out track map no longer disappears when a board opens.
+- Replay transition: no longer plays when the session changes (practice to qualifying, a new race).
+
 ## v1.3.2
 
 ### Fixes
