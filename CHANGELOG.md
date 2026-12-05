@@ -11,6 +11,17 @@ How each version's entry is written:
 - One short line per change, saying what the commentator will notice, not
   how it was done. Details belong in the README.
 
+## v1.4.1
+
+### Improvements
+
+- Car logos for Caterham (both new cars), Buick, HPD, Ray, Skip Barber and Super Formula; the USF 2000 and Indy Pro 2000 now show Tatuus.
+
+### Fixes
+
+- Mini Stock cars no longer show the Mini logo.
+- Race recap: each driver's name now lines up with the dot at the end of their line, with a thin line joining them where names are spread apart.
+
 ## v1.4.0
 
 ### New features
