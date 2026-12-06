@@ -11,6 +11,28 @@ How each version's entry is written:
 - One short line per change, saying what the commentator will notice, not
   how it was done. Details belong in the README.
 
+## v1.5.0
+
+### New features
+
+- Live timing website: the track map points out cars stopped or slow on track, and those shown the meatball or a black flag, with a list of them; and a P1 pointer follows each class's leader (or the overall leader) on the inside of the track. Both can be turned off in the Live timing tab.
+- Timing tower: when the white flag comes out, a pill says LEADER IS ON THE FINAL LAP (words and time your own) and the header stops the clock / lap count and shows FINAL LAP on white.
+- Timing tower: the gap and interval can change colour as a driver closes on the car ahead: a fade from white through yellow to red over a range you set, or up to three colours of your own at set gaps. A preview shows how it looks.
+- Championship: drivers short of the race distance can still get their qualifying points and pole bonus (on by default, untick to turn off).
+
+### Improvements
+
+- Timing tower: custom opacity for each column can now fade the whole column (text too), not just its background, and covers the Tyres, Stint and Car columns.
+- Modern design: the tower header's text sits on small dark plates under the white and chequered flags, and says FINISHED once the race is over.
+- Modern design: the "leader is on the final lap" notification is a slanted white plate laid out like the fastest lap one; the classic design keeps the white pill.
+- Modern design: the highlight on the spectated driver's row in the timing tower fades out like the on-track battle's.
+
+### Fixes
+
+- Gaps, intervals, lap times and timers no longer jitter as their numbers change, whatever the font.
+- Track maps (live timing website and My track map): flag tags no longer overlap each other or cover the track, the cars or the leader pointers, and the DQ tag's text is readable.
+- Live timing website: cars on the track map move smoothly, without speeding up and slowing down as updates arrive unevenly.
+
 ## v1.4.1
 
 ### Improvements
