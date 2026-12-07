@@ -11,6 +11,12 @@ How each version's entry is written:
 - One short line per change, saying what the commentator will notice, not
   how it was done. Details belong in the README.
 
+## v1.5.1
+
+### New features
+
+- Track details board: with no event rules typed in (or scanned from a rule book), it shows the session's own from iRacing: fixed or open setup, start, cautions, restarts, fast repairs, incident limit and fuel limit. Can be turned off.
+
 ## v1.5.0
 
 ### New features
