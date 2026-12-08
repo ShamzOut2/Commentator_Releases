@@ -11,6 +11,12 @@ How each version's entry is written:
 - One short line per change, saying what the commentator will notice, not
   how it was done. Details belong in the README.
 
+## v1.5.4
+
+### Fixes
+
+- Timing tower (modern design): side class headings no longer have a dark cut at the top corner.
+
 ## v1.5.3
 
 ### New features
