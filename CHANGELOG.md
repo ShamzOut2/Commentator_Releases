@@ -11,6 +11,12 @@ How each version's entry is written:
 - One short line per change, saying what the commentator will notice, not
   how it was done. Details belong in the README.
 
+## v1.5.5
+
+### Fixes
+
+- Lap tracker: sector times show again (they'd shrunk to nothing); a time too wide for its sector is made smaller to fit.
+
 ## v1.5.4
 
 ### Fixes
