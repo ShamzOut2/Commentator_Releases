@@ -11,6 +11,18 @@ How each version's entry is written:
 - One short line per change, saying what the commentator will notice, not
   how it was done. Details belong in the README.
 
+## v1.5.3
+
+### New features
+
+- Race results: the winner's whole race time, timed by the app from the green to the chequered flag (iRacing's results in the sim don't have it), and everyone on the winner's lap from theirs.
+- Rounds: a Winner's time box to type the winner's race time in (for races the app didn't watch from the start); everyone on the winner's lap gets their race time from it.
+
+### Fixes
+
+- Time penalties: a car with no race time saved no longer gets left out when the order is worked out again (a penalised car swapped with the car two places behind instead of dropping behind both).
+- Race results: gaps now come from iRacing's race times, not live timing (some cars had no gap, some a wrong one). Rounds already saved are put right too.
+
 ## v1.5.2
 
 ### New features
