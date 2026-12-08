@@ -11,6 +11,19 @@ How each version's entry is written:
 - One short line per change, saying what the commentator will notice, not
   how it was done. Details belong in the README.
 
+## v1.5.2
+
+### New features
+
+- Season calendar board: each car class's overall winner can be hidden, leaving just its categories' winners (GT3 · Pro, GT3 · Am).
+- Timing tower: class headings can run down the side of each class's drivers instead of across the top, at a width you set; in the modern design a dark strip tinted with the class colour, or the class colour itself. A hotkey switches the headings between the top and the side.
+- Grid walk: each driver's helmet and suit on a panel beside their card, from your own pictures in the car pictures folder (123456.helmet.png, 123456.suit.png), each at a size you set; a driver without one shows nothing there.
+
+### Improvements
+
+- The Dallara logo is now yellow with a blue outline, like the real one.
+- Lap tracker: sector and lap times are a little larger, the cards the same size.
+
 ## v1.5.1
 
 ### New features
