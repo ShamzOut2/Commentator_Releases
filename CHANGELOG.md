@@ -11,6 +11,26 @@ How each version's entry is written:
 - One short line per change, saying what the commentator will notice, not
   how it was done. Details belong in the README.
 
+## v1.5.6
+
+### New features
+
+- Timing screen: each part (driver list, talking points, race log, and now your own track map) can sit on the left or right of the window, or be hidden (▦ Show).
+- Talking points and the race log can each be popped out into a window of their own.
+
+### Improvements
+
+- Team logos line up everywhere: empty margins round a logo are cut off, wide logos are made smaller to match the rest, and each sits right against its name, centred in its row.
+- Driver season and head to head: a driver in a category (Pro, Am...) gets that category's championship, not the overall finishes.
+- Timing tower: a car that has finished shows the chequered flag rather than an old penalty flag (a disqualification still shows).
+- Track maps: when a map can't be found, your track map now says why (no internet, or none published yet) and looks again a few minutes later; a sign-in page from iRacing in place of a map no longer stops it trying the copy.
+
+### Fixes
+
+- Championship battle: a category's championship (GT3 · Pro, say) can be picked; it went back to the overall one.
+- Boards: team logos no longer make their rows taller than the rest (the teams' board ran off the bottom of the page), and the logo column is as wide as the logo size set, so none is cut off.
+- Timing tower (modern design): the car on camera's highlight fades out to the right on your own screen too, as the on-track battle's does.
+
 ## v1.5.5
 
 ### Fixes
