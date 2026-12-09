@@ -11,6 +11,11 @@ How each version's entry is written:
 - One short line per change, saying what the commentator will notice, not
   how it was done. Details belong in the README.
 
+## v1.5.7
+
+### Fixes
+- Team logos on the timing tower lose their white background again, as everywhere else.
+
 ## v1.5.6
 
 ### New features
