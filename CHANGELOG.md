@@ -11,6 +11,14 @@ How each version's entry is written:
 - One short line per change, saying what the commentator will notice, not
   how it was done. Details belong in the README.
 
+## v1.6.0
+
+### Improvements
+- Widgets tab: a See-through switch picks the usual way or the colour key for on-screen widgets.
+
+### Fixes
+- On-screen widgets are see-through again: the colour key the facts window pushed you onto goes back to the usual way.
+
 ## v1.5.9
 
 ### Fixes
