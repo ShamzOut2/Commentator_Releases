@@ -11,6 +11,11 @@ How each version's entry is written:
 - One short line per change, saying what the commentator will notice, not
   how it was done. Details belong in the README.
 
+## v1.5.9
+
+### Fixes
+- On-screen Track facts and Replay transition widgets no longer cover the whole monitor in a solid colour.
+
 ## v1.5.8
 
 ### New features
