@@ -11,6 +11,11 @@ How each version's entry is written:
 - One short line per change, saying what the commentator will notice, not
   how it was done. Details belong in the README.
 
+## v1.6.1
+
+### Fixes
+- Class headings down the side of the tower: a class logo (PRO, SEMI-PRO badges) reads up the strip at full size again.
+
 ## v1.6.0
 
 ### Improvements
