@@ -11,6 +11,14 @@ How each version's entry is written:
 - One short line per change, saying what the commentator will notice, not
   how it was done. Details belong in the README.
 
+## v1.6.2
+
+### New features
+- Live timing website: a webhook sends each new live timing link to your own website, and says when it goes offline (an address and a token; see docs/live-timing-webhook.md).
+
+### Fixes
+- A car towed to the pits no longer jumps to the top of the timing tower when iRacing counts the tow as a lap: it only ever drops from where it was towed.
+
 ## v1.6.1
 
 ### Fixes
