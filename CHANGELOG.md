@@ -10,6 +10,33 @@ How each version's entry is written:
   `### Improvements` and `### Fixes`. Leave out any that are empty.
 - One short line per change, saying what the commentator will notice, not
   how it was done. Details belong in the README.
+- Optionally, where the app's "Show me the changes" points at it, at the
+  end of the line: `<!-- show: app > #dual-card -->` (a tab, then an
+  element) or `<!-- show: widget-settings > laps.reference -->` (a widget's
+  setting).
+
+
+## v1.6.3
+
+### New features
+
+- Team events: show the team name instead of the driver, or "Team • driver in the car" (General, Names). <!-- show: widget-settings > general.name_focus -->
+- Co-commentators now see exactly what the host sees: the same widget settings, league, teams, logos and lap tracker colours. Only where each widget sits stays their own. <!-- show: app > #dual-card -->
+- A What's new screen the first time a new version opens, with "Show me the changes" to point each one out in the app. <!-- show: app > #whats-new-open -->
+- Driver stints on the Timing Screen: who's in each car, stint time, laps and pace, driver swaps in the race log, and warnings from your drive-time rules. <!-- show: timing > #stint-pane -->
+- What to watch on the Timing Screen: fights, cars closing in, trouble and front runners pitting, ranked, with one click to put the camera on them. <!-- show: timing > [data-part="director"] -->
+- Replays on the Timing Screen: incidents saved as they happen (or marked by hand), replayed with one click and then straight back to live. <!-- show: timing > [data-part="marks"] -->
+- Pre-race brief: a page on each driver with qualifying, their season, their championship rivals and your notes, to print or keep on a second screen. <!-- show: timing > #btn-brief -->
+- Cues between commentators: quick messages like "Over to you" or "Replay coming" between the host and co-hosts, never on stream. <!-- show: app > #dual-card -->
+
+### Improvements
+
+- Lap tracker sector colours now default to the overall session best, with clearer options. <!-- show: widget-settings > laps.reference -->
+- Hotkeys for What to watch (top or next suggestion), Replays (mark now, replay the newest) and each cue. <!-- show: hotkeys > #tab-hotkeys -->
+
+### Fixes
+
+- Live timing page: a purple sector beaten by someone else now turns green, even mid-lap.
 
 ## v1.6.2
 
