@@ -16,6 +16,20 @@ How each version's entry is written:
   setting).
 
 
+## v1.6.4
+
+### New features
+- Category tags (PRO, AM) on boards, driver card and lap tracker. <!-- show: widget-settings > driver.show_category -->
+- Fastest lap by category: new "Who gets the stopwatch" choice, used on the tower, boards, Timing and live page. <!-- show: widget-settings > standings.fastest_icon_for -->
+
+### Improvements
+- Grid walk 3D scene far lighter: draws only when moving, loads faster.
+
+### Fixes
+- Timed races now show the leader's final lap.
+- Modern tower header: small text plates gone on white and chequered flags.
+- Category championships score bonus points won within the category.
+
 ## v1.6.3
 
 ### New features
