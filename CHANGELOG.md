@@ -16,6 +16,19 @@ How each version's entry is written:
   setting).
 
 
+## v1.6.5
+
+### New features
+- Penalties board: option to hide the When column. <!-- show: widget-settings > board_penalties.show_when -->
+- Round penalties: option to keep the round's points as scored, penalty in the Pen column.
+
+### Improvements
+- Interval shows OUT and +1 Lap (tower, full-screen timing, Timing screen, live page).
+
+### Fixes
+- Timing screen qualifying order now by best lap, as the overlays.
+- Accented driver and team names from iRacing (č, ř, ő, ñ, é) no longer garbled.
+
 ## v1.6.4
 
 ### New features
